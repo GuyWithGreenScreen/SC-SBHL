@@ -17,7 +17,7 @@ import java.awt.*;
  * @author Mark Kupa
  */
 
-public abstract class AbstractJComponentBuilder<T extends JComponent, C extends AbstractJComponentBuilder<T, C>> {
+abstract class AbstractJComponentBuilder<T extends JComponent, C extends AbstractJComponentBuilder<T, C>> {
 
     protected T object;
 

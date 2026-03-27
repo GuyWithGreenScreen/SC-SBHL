@@ -1,4 +1,4 @@
-package dev.gwgs.BuildHelper.Helpers;
+package dev.gwgs.BuildHelper.Handlers;
 
 import dev.gwgs.BuildHelper.Exceptions.InvalidRowColConfiguration;
 
@@ -15,7 +15,7 @@ import dev.gwgs.BuildHelper.Exceptions.InvalidRowColConfiguration;
  **/
 
 
-public class RowColHelper {
+class RowColHelper {
 
     public final int rowSize;
     public final int cols;

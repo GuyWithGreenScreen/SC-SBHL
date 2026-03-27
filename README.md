@@ -28,10 +28,10 @@ Handlers help abstract creating structures which will usually take more code to 
 This libary provides the following handlers:
 
 - FrameHandler
-This handler makes it more simple to create a JFrame
+(This handler makes it more simple to create a JFrame)
 
 - JComponentArrHandler
-This handler makes it very simple to create 1D or 2D object arrays
+(This handler makes it very simple to create 1D or 2D object arrays)
 
 > Helpers
 
@@ -40,10 +40,10 @@ Helpers are either supplementary classes for other classes, or simple functions 
 This library provides the following helpers:
 
 - JComponentHelper
-A deprecated class containing static methods to create JComponents
+(A deprecated class containing static methods to create JComponents)
 
 - Vec2i
-A Vector2 Integer object
+(A Vector2 Integer object)
 
 ## DISCLAIMER
 
